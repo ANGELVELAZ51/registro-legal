@@ -33,7 +33,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:24px}
 <nav><a href="index.html">Aviso de privacidad</a><a href="terminos.html">Términos y condiciones</a><a href="eliminar-cuenta.html">Eliminar cuenta</a></nav>
 <div class="card">
 <h1>Aviso de privacidad</h1>
-<p class="fecha">Última actualización: 30 de octubre de 2026</p>
+<p class="fecha">Última actualización: 8 de diciembre de 2026</p>
 <p>Ángel Velázquez, con domicilio en México (contacto: <a href="mailto:appde.registros@gmail.com">appde.registros@gmail.com</a>) (en adelante, "Registro", "la Plataforma" o "el Responsable", según corresponda), es responsable del tratamiento de los datos personales que recaba directamente de las personas usuarias para proporcionar, mantener, proteger y administrar la plataforma Registro.</p>
 <p>Registro es una herramienta tecnológica destinada a comerciantes independientes para facilitar la organización y administración de información relacionada con sus actividades.</p>
 <h2>1. DATOS PERSONALES QUE RECOPILAMOS</h2>
@@ -43,8 +43,9 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:24px}
 <h3>b) Datos técnicos y de uso:</h3>
 <ul><li>Un identificador aleatorio generado por la app para reconocer el dispositivo dentro de la cuenta.</li><li>Información del dispositivo.</li><li>Sistema operativo y versión.</li><li>Información relacionada con el funcionamiento de la aplicación.</li><li>Registros técnicos necesarios para seguridad, mantenimiento y solución de errores.</li></ul>
 <h3>c) Ubicación:</h3>
-<p>Cuando la persona usuaria utilice la función de creación de rutas y otorgue los permisos correspondientes, Registro podrá acceder a la ubicación geográfica del dispositivo para identificar la ubicación actual como punto de partida o referencia para la generación de la ruta solicitada.</p>
-<p>La ubicación será utilizada para esta finalidad y conforme a los permisos otorgados por la persona usuaria. Se usa solo mientras la app está abierta; Registro no accede a la ubicación en segundo plano ni la guarda en sus servidores.</p>
+<p>Cuando la persona usuaria utilice la función de creación de rutas o el mapa para guardar una ubicación, y otorgue los permisos correspondientes, Registro podrá acceder a la ubicación geográfica del dispositivo para usarla como punto de partida de la ruta o para señalar el lugar en el mapa.</p>
+<p>Para calcular la ruta o mostrar el mapa y la dirección, las coordenadas necesarias se envían a los servicios de mapas indicados en el apartado 6. No se envían junto con el nombre, el correo ni otros datos de la cuenta.</p>
+<p>La ubicación se usa solo mientras la app está abierta; Registro no accede a la ubicación en segundo plano ni la guarda en sus servidores.</p>
 <h3>d) Información introducida por la persona usuaria:</h3>
 <p>Registro permite que los emprendedores incorporen información relacionada con sus actividades, incluyendo, según las funciones utilizadas:</p>
 <ul><li>Nombre de clientes, consultores u otras personas.</li><li>Teléfono y otros datos de contacto.</li><li>Ciudad.</li><li>Información relacionada con pedidos o registros.</li><li>Fechas.</li><li>Importes y estados de pago.</li><li>Información relacionada con cobranza.</li><li>Información de seguimiento y productividad.</li></ul>
@@ -75,7 +76,8 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:24px}
 <p>Al crear una cuenta, la persona usuaria deberá confirmar que cumple con este requisito.</p>
 <h2>6. PROVEEDORES, TRANSFERENCIAS Y SERVICIOS DE TERCEROS</h2>
 <p>Para proporcionar determinadas funciones de Registro, utilizamos los siguientes proveedores tecnológicos que actúan como encargados o terceros receptores:</p>
-<ul><li>Supabase: servicios de autenticación y base de datos para crear y administrar la cuenta (nombre, correo y estado de la cuenta).</li><li>OpenStreetMap (Nominatim): cuando una dirección no tiene coordenadas, el texto de la dirección o ciudad se envía a este servicio para ubicarla en el mapa al crear una ruta.</li><li>Google Maps: al abrir una ruta o una ubicación, la app la envía a Google Maps, que la trata conforme a su propia política de privacidad.</li></ul>
+<ul><li>Supabase: servicios de autenticación y base de datos para crear y administrar la cuenta (nombre, correo y estado de la cuenta).</li><li>OSRM (router.project-osrm.org): al crear una ruta se envían las coordenadas del punto de partida y de las paradas, sin nombres, para calcular los tiempos de manejo por calle.</li><li>OpenStreetMap (Nominatim y mapas): al usar el mapa se envían las coordenadas del punto mostrado o el texto buscado, para obtener la dirección y las imágenes del mapa. Cuando una dirección no tiene coordenadas, su texto o ciudad se envía para ubicarla al crear una ruta.</li><li>Google Maps: al abrir una ruta o una ubicación, la app la envía a Google Maps, que la trata conforme a su propia política de privacidad.</li></ul>
+<p>OSRM y OpenStreetMap son servicios externos que, como cualquier servicio de internet, reciben también la dirección IP del dispositivo y tratan los datos conforme a sus propias políticas. La persona usuaria puede negar el permiso de ubicación y seguir usando las demás funciones de Registro.</p>
 <p>Registro no vende datos personales ni los comparte con fines publicitarios, y no muestra anuncios.</p>
 <p>Las transferencias o comunicaciones de datos se realizarán únicamente para finalidades determinadas y conforme a la legislación aplicable.</p>
 <h2>7. TECNOLOGÍAS DE ALMACENAMIENTO LOCAL</h2>
